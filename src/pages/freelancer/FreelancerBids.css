@@ -1,0 +1,208 @@
+.freelancer-bids-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8eef5 100%);
+  padding: 20px;
+}
+
+.bids-header {
+  max-width: 1000px;
+  margin: 0 auto 32px;
+}
+
+.btn-back {
+  background: transparent;
+  color: #1e3a5f;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 16px;
+}
+
+.btn-back:hover {
+  color: #2c5f8d;
+  transform: translateX(-4px);
+}
+
+.bids-title {
+  color: #1e3a5f;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.bids-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.loading-message {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  color: #6c757d;
+  font-size: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.error-message {
+  background: #fee;
+  border: 1px solid #fcc;
+  border-radius: 12px;
+  color: #c33;
+  padding: 16px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.empty-state {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 60px 40px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.empty-state h3 {
+  color: #1e3a5f;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+.empty-state p {
+  color: #6c757d;
+  font-size: 16px;
+  margin: 0 0 24px 0;
+}
+
+.bids-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bid-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.bid-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(30, 58, 95, 0.15);
+}
+
+.bid-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.bid-project-id {
+  color: #1e3a5f;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.bid-status {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.bid-status.accepted {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.bid-status.pending {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.bid-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bid-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-label {
+  color: #6c757d;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-value {
+  color: #1e3a5f;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.bid-message {
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #2c5f8d;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #1e3a5f 0%, #2c5f8d 100%);
+  color: #ffffff;
+  padding: 12px 32px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #152d47 0%, #1e4a6f 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(30, 58, 95, 0.3);
+}
+
+@media (max-width: 768px) {
+  .bids-title {
+    font-size: 24px;
+  }
+
+  .bid-header-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .empty-state {
+    padding: 40px 20px;
+  }
+}
